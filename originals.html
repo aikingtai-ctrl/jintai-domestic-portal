@@ -120,7 +120,7 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid 
   (() => {
     'use strict';
     const key = 'jt_gate';
-    const expected = '6e95ff3e55611d24803014d9de77b401f191f198f9372577e58f9aa2e51771d3';
+    const expected = '244aa3feafc00524fc187aa387237c328601dc17c2e1488b9e237fc9533e304f';
     let admitted = false;
     try { admitted = localStorage.getItem(key) === expected || sessionStorage.getItem(key) === expected; } catch (_) {}
     if (!admitted && (location.hostname === 'localhost' || location.hostname === '127.0.0.1')) admitted = true;
